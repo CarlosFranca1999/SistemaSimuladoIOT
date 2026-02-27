@@ -50,10 +50,5 @@ python app.py
 Acesse no navegador:
 
 http://127.0.0.1:5000
-📌 Observações
-
-Sistema totalmente simulado (sem hardware real).
-
-Dados armazenados apenas em memória.
 
 Ideal para projetos acadêmicos e demonstrações de IoT.
